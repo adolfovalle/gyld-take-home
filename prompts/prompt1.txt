@@ -1,0 +1,2 @@
+I am giving you a sample of the data for A.
+Lets get to work then: Given player data with fields like historical_events_participated, historical_event_engagements, historical_points_earned, historical_messages_sent, days_active_last_30, propose a method to calculate a single 'engagement score' for each player. Explain why these fields are relevant and how to combine them, including any necessary normalization.
